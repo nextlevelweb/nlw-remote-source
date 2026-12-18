@@ -17,11 +17,6 @@ third-party notices are included in each source archive.
 - [NLW Remote 0.14.2-rc2 corresponding source](https://github.com/nextlevelweb/nlw-remote-source/releases/tag/nlw-remote-0.14.2-rc2) — previous
   reviewed customer-support-page source archive, retained for traceability of
   the earlier deployment; same pinned upstream source.
-  OpenRMM v0.14.2 upstream source at commit
-  `92bae654406fbd98e686dbe95e4c67372ddfb7e1`, the reviewed NLW branding
-  overlay (including the clarified Dutch/English customer support page),
-  license and notice texts, deterministic build instructions, expected
-  output hashes and `MANIFEST.sha256` (2026-12-18).
 - [NLW Remote 0.14.2-rc1 corresponding source](https://github.com/nextlevelweb/nlw-remote-source/releases/tag/nlw-remote-0.14.2-rc1) — previous
   reviewed RC-A source archive, retained for traceability of the initial
   deployment; same pinned upstream source.
